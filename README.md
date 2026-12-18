@@ -10,6 +10,7 @@ RTL Design and functional verification labs using Verilog, Verilator, and GTKWav
 | **Combinational** | 4x1 Multiplexer | `01_combinational/mux4x1/` | 4-to-1 behavioral multiplexer with 2-bit select line |
 | **Sequential** | Ripple Counter | `02_sequential/ripple_counter/` | 4-bit asynchronous ripple counter with reset |
 | **Memory / Datapath** | Register File | `03_memory/regfile_lab/` | Synchronous multi-port register file design and waveform verification |
+| **Communication** | UART Receiver | `04_communication/uart_receiver/` | Serial UART RX module with 2-FF synchronizer and midpoint sampling |
 
 ## Simulation Flow
 
