@@ -22,3 +22,9 @@ verilator --binary -j 0 -Wall --trace <design>.v <testbench>.v
 ./obj_dir/V<top_module>
 gtkwave <waveform>.vcd
 ```
+
+### 06. Memory Architectures
+* **64KB (64k x 8-bit) Single-Port SRAM** (`06_memory/sram_64kx8/`)
+  * **Architecture:** 256 rows × 256 columns (words), 8-bit word length (512 Kbits total).
+  * **Features:** 8-bit row address, 8-bit column address with a 256-to-1 column multiplexer, 8-bit write port, and mutually exclusive single-port read/write controls.
+  * **Files:** `sram_64kx8.v` (RTL), `sram_64kx8_tb.v` (Testbench).
