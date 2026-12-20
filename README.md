@@ -28,3 +28,7 @@ gtkwave <waveform>.vcd
   * **Architecture:** 256 rows × 256 columns (words), 8-bit word length (512 Kbits total).
   * **Features:** 8-bit row address, 8-bit column address with a 256-to-1 column multiplexer, 8-bit write port, and mutually exclusive single-port read/write controls.
   * **Files:** `sram_64kx8.v` (RTL), `sram_64kx8_tb.v` (Testbench).
+
+### AMBA APB-to-UART Bridge (`05_bus_protocols/apb_uart`)
+- **Files:** `uart.v`, `apb_uart_bridge.v`, `apb_uart_top.v`, `apb_uart_tb.v`
+- **Description:** Designed, integrated, and verified an AMBA APB slave-to-UART peripheral bridge in Verilog RTL. Decodes two-phase APB Setup/Access bus transfers (`PSEL`, `PENABLE`, `PWRITE`, `PADDR`) to manage memory-mapped TX/RX data (`0x00`) and status flags (`0x04`). Verified loopback byte transfers (`0xA5` and `0x3C`) and flag clearing (`rx_ready`, `rx_clear`) using Verilator and GTKWave.
