@@ -10,10 +10,10 @@ RTL Design and functional verification labs using Verilog, Verilator, and GTKWav
 | **Combinational** | 4x1 Multiplexer | `01_combinational/mux4x1/` | 4-to-1 behavioral multiplexer with 2-bit select line |
 | **Sequential** | Ripple Counter | `02_sequential/ripple_counter/` | 4-bit asynchronous ripple counter with reset |
 | **Sequential** | 2-Stage CDC Synchronizer | `02_sequential/cdc_synchronizer/` | Dual flip-flop synchronizer to prevent metastability across clock domains |
-| **Sequential** | 2-Stage CDC Synchronizer | `02_sequential/cdc_synchronizer/` | Dual flip-flop synchronizer to prevent metastability across clock domains |
 | **Memory / Datapath** | Register File | `03_memory/regfile_lab/` | Synchronous multi-port register file design and waveform verification |
 | **Communication** | UART Receiver | `04_communication/uart_receiver/` | Serial UART RX module with 2-FF synchronizer and midpoint sampling |
 | **Bus Protocols** | APB Timer | `05_bus_protocols/apb_timer/` | Memory-mapped APB countdown timer with Verilator testbench |
+| **Low Power** | Clock Gating Lab | `clock_gating_lab/` | Regular vs. clock-gated D flip-flop comparison to reduce dynamic power |
 
 ## Simulation Flow
 
