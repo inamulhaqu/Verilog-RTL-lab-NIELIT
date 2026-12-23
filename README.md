@@ -34,3 +34,6 @@ gtkwave <waveform>.vcd
 ### AMBA APB-to-UART Bridge (`05_bus_protocols/apb_uart`)
 - **Files:** `uart.v`, `apb_uart_bridge.v`, `apb_uart_top.v`, `apb_uart_tb.v`
 - **Description:** Designed, integrated, and verified an AMBA APB slave-to-UART peripheral bridge in Verilog RTL. Decodes two-phase APB Setup/Access bus transfers (`PSEL`, `PENABLE`, `PWRITE`, `PADDR`) to manage memory-mapped TX/RX data (`0x00`) and status flags (`0x04`). Verified loopback byte transfers (`0xA5` and `0x3C`) and flag clearing (`rx_ready`, `rx_clear`) using Verilator and GTKWave.
+
+### Clock Gating Lab (`clock_gating_lab`)
+Designed and verified a clock-gated D flip-flop (`ff_with_gating`) alongside a standard D flip-flop (`ff_no_gating`) in Verilog using Verilator and GTKWave. Simulation waveforms confirm that gating the clock when `enable = 0` halts unnecessary flip-flop toggling while preserving state, demonstrating how clock gating cuts dynamic switching power during idle cycles.
